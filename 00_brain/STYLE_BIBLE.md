@@ -2,6 +2,8 @@
 
 > Only rules explicitly chosen by Yasin are added here.
 
+> **Partly outdated (31 Dec 2026):** the approved "Circle" video uses a `1080×1080` square and one heavy white sans-serif word at a time. Sections 2 and 3 below describe earlier tests. See `LESSONS_VIDEO_01_CIRCLE.md`.
+
 ## 1. Color & Visual Mood
 - **Anchor Direction:** **Dark Cinematic** (deep controlled shadows, moody contrast, restrained natural saturation — never raw phone HDR glare).
 - **Adaptability Rule:** Never slap a one-size-fits-all filter onto every clip. Always judge each clip's actual lighting, sky, and mood dynamically—aiming for that grounded, darker cinematic feel while letting each shot breathe naturally.
