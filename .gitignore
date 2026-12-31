@@ -1,0 +1,40 @@
+# Secrets (NEVER commit!)
+.env
+*.env
+
+# Dependencies & Build Outputs
+node_modules/
+studio_engine/out/
+studio_engine/build/
+.remotion/
+tools/
+
+# Raw Footage, Audio, Large Binaries & Personal Catalog
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.webm
+*.zip
+*.trf
+01_footage_index/drive_index/catalog.json
+01_footage_index/batch_01_calibration/
+01_footage_index/batch_01_proxies/
+01_footage_index/master_pool/
+01_footage_index/music_and_sfx/
+01_footage_index/tmp_tutorials/
+02_projects/foundation_tests/
+02_projects/01_city_vs_nature/
+02_projects/master_pack/
+02_projects/v2_rebuild/voice_options/
+02_projects/v2_rebuild/music_options/
+02_projects/v2_rebuild/sfx_options/
+02_projects/v2_rebuild/final_master/
+02_projects/v2_rebuild/square_master/
+02_projects/v2_rebuild/resolve_handoff/media/
+_tmp*/
+tmp*/

@@ -1,0 +1,69 @@
+{
+  "composition": "JackGriffithEssay",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 4.0,
+  "dropSec": 2.4,
+  "hookShot": {
+    "src": "clips/smoke_ch05.mp4",
+    "durationSec": 2.4,
+    "startFromSec": 0,
+    "volume": 0.45,
+    "kenBurns": { "fromScale": 1.0, "toScale": 1.055 }
+  },
+  "posterConfig": {
+    "align": "left",
+    "paddingX": 84,
+    "scrimStrength": 0.16,
+    "animation": "instant",
+    "lowercase": true,
+    "offsetY": -45
+  },
+  "posterLines": [
+    {
+      "words": [
+        { "text": "some", "atSec": 0.12, "size": "md", "font": "sans", "weight": 800 },
+        { "text": "places", "atSec": 0.42, "size": "xl", "font": "sans", "weight": 900 }
+      ]
+    },
+    {
+      "words": [
+        { "text": "quietly", "atSec": 0.80, "size": "xl", "font": "instrument-serif", "italic": true, "color": "#E8C58E" },
+        { "text": "remind", "atSec": 1.18, "size": "lg", "font": "sans", "weight": 800 }
+      ]
+    },
+    {
+      "words": [
+        { "text": "you", "atSec": 1.48, "size": "md", "font": "sans", "weight": 700 },
+        { "text": "who", "atSec": 1.70, "size": "lg", "font": "sans", "weight": 800 },
+        { "text": "you", "atSec": 1.92, "size": "lg", "font": "sans", "weight": 800 },
+        { "text": "are.", "atSec": 2.08, "size": "xl", "font": "sans", "weight": 900 }
+      ]
+    }
+  ],
+  "bodyShots": [
+    {
+      "src": "clips/smoke_ch05.mp4",
+      "durationSec": 1.6,
+      "startFromSec": 2.0,
+      "volume": 0.2,
+      "kenBurns": { "fromScale": 1.04, "toScale": 1.0 }
+    }
+  ],
+  "captionStyle": "bold-serif",
+  "captions": [
+    {
+      "text": "And nothing out here\nis asking you to rush.",
+      "startSec": 2.50,
+      "endSec": 3.92,
+      "emphasisWords": ["nothing"]
+    }
+  ],
+  "film": {
+    "grainOpacity": 0.085,
+    "vignetteStrength": 0.46,
+    "halationOverlay": 0.06,
+    "warmWash": 0.03
+  }
+}

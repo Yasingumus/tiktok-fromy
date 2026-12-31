@@ -1,0 +1,22 @@
+{
+  "composition": "DarkDisciplineReel",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+    { "src": "clips/smoke_ch05.mp4", "durationSec": 2.0, "startFromSec": 0 },
+    { "src": "clips/smoke_ch05.mp4", "durationSec": 2.0, "startFromSec": 1.8 }
+  ],
+  "titles": [
+    { "text": "BUILT IN\nSILENCE.", "startSec": 0.35, "endSec": 1.9, "variant": "editorial-bold", "fontSize": 72 },
+    { "text": "FROM YASIN", "startSec": 2.25, "endSec": 3.85, "variant": "minimal-micro" }
+  ],
+  "beatHitsSec": [2.0],
+  "lightLeakSec": [2.0],
+  "subtleCutPunch": true,
+  "film": {
+    "grainOpacity": 0.10,
+    "vignetteStrength": 0.62,
+    "lightLeakOpacity": 0.32
+  }
+}

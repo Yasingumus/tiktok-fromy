@@ -1,0 +1,40 @@
+{
+  "composition": "RagibPoeticFilm",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "frameMode": "4:3-window",
+  "matteColor": "#08080A",
+  "shots": [
+    {
+      "src": "clips/smoke_ch05.mp4",
+      "durationSec": 4.0,
+      "startFromSec": 0,
+      "volume": 0.35
+    }
+  ],
+  "titleCard": {
+    "text": "Stillness",
+    "subtitle": "Alpenglow, Switzerland",
+    "startSec": 0.2,
+    "endSec": 2.0,
+    "font": "instrument-serif"
+  },
+  "subtitles": [
+    {
+      "text": "The mountain never hurries,\nyet everything arrives in season.",
+      "startSec": 2.15,
+      "endSec": 3.9
+    }
+  ],
+  "subtitleStyle": {
+    "font": "dm-sans",
+    "fontSize": 36,
+    "fadeSec": 0.35
+  },
+  "film": {
+    "grainOpacity": 0.09,
+    "vignetteStrength": 0.28,
+    "halationOverlay": 0.045
+  }
+}

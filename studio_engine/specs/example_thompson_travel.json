@@ -1,0 +1,32 @@
+{
+  "composition": "ThompsonKineticTravel",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "dropSec": 2.2,
+  "hookShots": [
+    {
+      "src": "clips/smoke_ch05.mp4",
+      "durationSec": 2.2,
+      "startFromSec": 0
+    }
+  ],
+  "hookQuote": {
+    "text": "Take the trip while\nthe people you love are still here.",
+    "font": "playfair",
+    "fontSize": 56,
+    "showQuotes": true,
+    "scrimStrength": 0.34
+  },
+  "montageShots": [
+    { "src": "clips/smoke_ch05.mp4", "durationSec": 0.9, "startFromSec": 1.2 },
+    { "src": "clips/smoke_ch05.mp4", "durationSec": 0.9, "startFromSec": 2.4 }
+  ],
+  "autoMicroPunch": true,
+  "dropFlash": true,
+  "film": {
+    "grainOpacity": 0.085,
+    "vignetteStrength": 0.42,
+    "halationOverlay": 0.07
+  }
+}
